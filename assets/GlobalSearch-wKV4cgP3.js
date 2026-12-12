@@ -1,0 +1,1 @@
+import{Ei as e,Ii as t,Ri as n,g as r,ji as i}from"./index-DFi_dq-g.js";var a=n(t(),1),o=e();function s(){let e=r(e=>e.open);return a.useEffect(()=>{e()},[e]),(0,o.jsx)(i,{to:`/`,replace:!0})}var c=a.memo(s);export{c as default};

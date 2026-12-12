@@ -1,0 +1,1 @@
+.contact-edit{gap:var(--space-4);grid-template-columns:1fr;display:grid}@media (width>=768px){.contact-edit{grid-template-columns:repeat(2,minmax(0,1fr))}}.contact-edit__field--full{grid-column:1/-1}.contact-edit .form-field{margin-bottom:0}

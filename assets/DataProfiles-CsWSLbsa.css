@@ -1,0 +1,1 @@
+.data-profiles-page{gap:var(--space-5);flex-direction:column;min-width:0;display:flex}.data-profiles-page__list{gap:var(--space-3);grid-template-columns:minmax(0,1fr);display:grid}@media (width>=1024px){.data-profiles-page__list{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,1 @@
+import{Ii as e,Mi as t,Ni as n,Ri as r,h as i}from"./index-DFi_dq-g.js";var a=r(e(),1);function o(){let e=window.history.state;return typeof e?.idx==`number`&&e.idx>0}function s(e){let r=n(),s=t();return(0,a.useCallback)(()=>{if(o()){r(-1);return}let t=e??i(s.pathname).parentPath??`/`;r(t,{replace:!0})},[r,s.pathname,e])}export{s as t};
